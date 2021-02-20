@@ -1,4 +1,4 @@
-# ArchVisCineCameraActor
+# ArchVis CineCamera
 
 
 ## ArchVisCineCameraActor
