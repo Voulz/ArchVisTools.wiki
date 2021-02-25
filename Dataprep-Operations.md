@@ -82,3 +82,7 @@ For the operation to know which `StaticMeshActor` belongs to which empty `Actor`
 ![](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/ArchVis_Dataprep_SimplifyHierarchy1_.jpg)
 
 ![](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/ArchVis_Dataprep_SimplifyHierarchy2_.jpg)
+
+# Follow Camera
+
+The operation `Follow Camera` is located in the `Operations > Behavior` section. It makes the selected component follow the camera. It is intended to be used for SketchUp Components with this option, so might not work as expected in other cases.
