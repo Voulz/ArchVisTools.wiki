@@ -3,13 +3,13 @@
 > The Dataprep Operations included in this plugin were made for my workflow bringing SketchUp files into Unreal. They should run properly on other files imported from other applications but I did not get an opportunity to test this. If you encounter any issue, please let me know via the [Issues](https://github.com/Voulz/ArchVisTools/issues) page.
 
 
-# Setup
+# Sample File Setup
 
-To demonstrate the given Dataprep Operations, here is a simple Sketchup Model:
+To demonstrate the given Dataprep Operations, I made a simple Sketchup Model available [here](https://github.com/Voulz/ArchVisTools/tree/main/SampleModels/SketchUp):
 
 ![ArchVis_Dataprep_SketchupScene](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/Originals/ArchVis_Dataprep_SketchupScene.jpg)
 
-and its hierarchy:
+Here is its hierarchy:
 
 ![ArchVis_Dataprep_SketchupScene2](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/Originals/ArchVis_Dataprep_SketchupScene2.jpg)
 ![ArchVis_Dataprep_SketchupOutliner](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/Originals/ArchVis_Dataprep_SketchupOutliner.jpg)
