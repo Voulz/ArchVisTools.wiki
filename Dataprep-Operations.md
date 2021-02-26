@@ -85,4 +85,18 @@ For the operation to know which `StaticMeshActor` belongs to which empty `Actor`
 
 # Follow Camera
 
-The operation `Follow Camera` is located in the `Operations > Behavior` section. It makes the selected component follow the camera. It is intended to be used for SketchUp Components with this option, so might not work as expected in other cases.
+The operation `Follow Camera` is located in the `Operations > Behavior` section. It makes the selected actor follow the camera. It is intended to be used for SketchUp Components with the option 'Always face camera' turned on, so might not work as expected in other cases.
+
+The node requires the name of the tag that defines which component needs to have this feature turned on.
+
+![](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/ArchVis_Dataprep_FaceCamera1_.jpg)
+
+It should also be noted that even though you might want to have the behavior visible in the Dataprep window after Executing the Recipe, it only works in the Editor Viewport (after commiting or reimporting) and in Game. Here are 2 screenshots from the editor window:
+
+![](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/Originals/ArchVis_Dataprep_FaceCamera2.jpg)
+
+![](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/Originals/ArchVis_Dataprep_FaceCamera3.jpg)
+
+If the actor stopped following the camera and you do not know why, make sure that the Realtime viewport is turned on else it will not work.
+
+![](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/ArchVis_Dataprep_FaceCamera4_.jpg)
