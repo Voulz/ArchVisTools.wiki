@@ -9,12 +9,12 @@ For the output to work properly, either delete or deactivate the default `Deferr
 ![Delete or deactivate the default Deferred Rendering Pass](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/ArchVis_MRQ_Deferred%20Rendering2_.jpg)
 
 The following Passes are available:
-- [ArchVis] Deferred Rendering
-- [ArchVis] Deferred Rendering (Unlit)
-- [ArchVis] Deferred Rendering (Detail Lighting)
-- [ArchVis] Deferred Rendering (Lighting Only)
-- [ArchVis] Deferred Rendering (Reflections Only)
-- [ArchVis] Path Tracer
+- [[ArchVis] Deferred Rendering](https://github.com/Voulz/ArchVisTools/wiki/Movie-Render-Queue-Passes#archvis-deferred-rendering)
+- [[ArchVis] Deferred Rendering (Unlit)](https://github.com/Voulz/ArchVisTools/wiki/Movie-Render-Queue-Passes#archvis-deferred-rendering-unlit)
+- [[ArchVis] Deferred Rendering (Detail Lighting)](https://github.com/Voulz/ArchVisTools/wiki/Movie-Render-Queue-Passes#archvis-deferred-rendering-detail-lighting)
+- [[ArchVis] Deferred Rendering (Lighting Only)](https://github.com/Voulz/ArchVisTools/wiki/Movie-Render-Queue-Passes#archvis-deferred-rendering-lighting-only)
+- [[ArchVis] Deferred Rendering (Reflections Only)](https://github.com/Voulz/ArchVisTools/wiki/Movie-Render-Queue-Passes#archvis-deferred-rendering-reflections-only)
+- [[ArchVis] Path Tracer](https://github.com/Voulz/ArchVisTools/wiki/Movie-Render-Queue-Passes#archvis-deferred-rendering-path-tracer)
 
 ## Common Settings
 
@@ -57,12 +57,16 @@ With an `ArchVisCineCamera` properly set up and an `[ArchVis] Deferred Rendering
 
 ![FinalImage](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/Originals/DownTown.FinalImage%5BArchVis%5D.png)
 
+![FinalImage GIF](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/MarketingImages/DownTown0.FinalImage%5BArchVis%5DS.gif)
+
 ## [ArchVis] Deferred Rendering (Unlit)
 
 Same as a regular `Deferred Rendering (Unlit) Pass` but handles the Perspective Correction of an `ArchVisCineCamera`.  
 With an `ArchVisCineCamera` properly set up and an `[ArchVis] Deferred Rendering (Unlit) Pass` (note how the vertical lines stay vertical):
 
 ![Unlit](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/Originals/DownTown.Unlit%5BArchVis%5D.png)
+
+![Unlit GIF](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/MarketingImages/DownTown0.Unlit%5BArchVis%5DS.gif)
 
 ## [ArchVis] Deferred Rendering (Detail Lighting)
 
@@ -71,12 +75,16 @@ With an `ArchVisCineCamera` properly set up and an `[ArchVis] Deferred Rendering
 
 ![DetailLightingOnly](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/Originals/DownTown.DetailLightingOnly%5BArchVis%5D.png)
 
+![DetailLightingOnly GIF](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/MarketingImages/DownTown0.DetailLightingOnly%5BArchVis%5DS.gif)
+
 ## [ArchVis] Deferred Rendering (Lighting Only)
 
 Same as a regular `Deferred Rendering (Lighting Only) Pass` but handles the Perspective Correction of an `ArchVisCineCamera`.  
 With an `ArchVisCineCamera` properly set up and an `[ArchVis] Deferred Rendering (Lighting Only) Pass` (note how the vertical lines stay vertical):
 
 ![LightingOnly](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/Originals/DownTown.LightingOnly%5BArchVis%5D.png)
+
+![LightingOnly GIF](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/MarketingImages/DownTown0.LightingOnly%5BArchVis%5DS.gif)
 
 ## [ArchVis] Deferred Rendering (Reflections Only)
 
@@ -85,9 +93,13 @@ With an `ArchVisCineCamera` properly set up and an `[ArchVis] Deferred Rendering
 
 ![ReflectionsOnly](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/Originals/DownTown.ReflectionsOnly%5BArchVis%5D.png)
 
+![ReflectionsOnly GIF](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/MarketingImages/DownTown0.ReflectionsOnly%5BArchVis%5DS.gif)
+
 ## [ArchVis] Deferred Rendering (Path Tracer)
 
 Same as a regular `Deferred Rendering (Path Tracer) Pass` but handles the Perspective Correction of an `ArchVisCineCamera`.  
 With an `ArchVisCineCamera` properly set up and an `[ArchVis] Deferred Rendering (Path Tracer) Pass` (note how the vertical lines stay vertical):
 
 ![PathTracer](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/Originals/DownTown.PathTracer%5BArchVis%5D.png)
+
+![PathTracer GIF](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/MarketingImages/DownTown0.PathTracer%5BArchVis%5DS.gif)
