@@ -32,3 +32,5 @@
 	* [Custom Operations](https://github.com/Voulz/ArchVisTools/wiki/Dataprep-Operations#custom-operations)
 
 * [FAQ](https://github.com/Voulz/ArchVisTools/wiki/FAQ)
+
+* [Sample File](https://github.com/Voulz/ArchVisTools/wiki/Sample-File)
