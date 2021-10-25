@@ -3,16 +3,17 @@
 * [ArchVis Cine Camera](https://github.com/Voulz/ArchVisTools/wiki/ArchVis-Cine-Camera)
   * [ArchVisCineCameraActor](https://github.com/Voulz/ArchVisTools/wiki/ArchVis-Cine-Camera#archviscinecameraactor)
   * [ArchVisCineCameraComponent](https://github.com/Voulz/ArchVisTools/wiki/ArchVis-Cine-Camera#archviscinecameracomponent)
-  * [ArchVisSceneCapture2D](https://github.com/Voulz/ArchVisTools/wiki/ArchVis-Cine-Camera#archviscinecameraactor)
-  * [ArchVisSceneCaptureComponent2D](https://github.com/Voulz/ArchVisTools/wiki/ArchVis-Cine-Camera#archviscinecameracomponent)
+  * [ArchVisSceneCapture2D](https://github.com/Voulz/ArchVisTools/wiki/ArchVis-Cine-Camera#archvisscenecapture2d)
+  * [ArchVisSceneCaptureComponent2D](https://github.com/Voulz/ArchVisTools/wiki/ArchVis-Cine-Camera#archvisscenecapturecomponent2d)
 
 * [ArchVis Components](https://github.com/Voulz/ArchVisTools/wiki/ArchVis-Components)
-  * [SU_FaceCameraComponent](https://github.com/Voulz/ArchVisTools/wiki/ArchVis-Components#su_facecameracomponent)
+  * [FaceCameraComponent](https://github.com/Voulz/ArchVisTools/wiki/ArchVis-Components#facecameracomponent)
 
 * [Movie Render Queue Passes](https://github.com/Voulz/ArchVisTools/wiki/Movie-Render-Queue-Passes)
   * [Deferred Rendering](https://github.com/Voulz/ArchVisTools/wiki/Movie-Render-Queue-Passes#archvis-deferred-rendering)
   * [Deferred Rendering (Unlit)](https://github.com/Voulz/ArchVisTools/wiki/Movie-Render-Queue-Passes#archvis-deferred-rendering-unlit)
   * [Deferred Rendering (Detail Lighting)](https://github.com/Voulz/ArchVisTools/wiki/Movie-Render-Queue-Passes#archvis-deferred-rendering-detail-lighting)
+  * [Deferred Rendering (Lighting Only)](https://github.com/Voulz/ArchVisTools/wiki/Movie-Render-Queue-Passes#archvis-deferred-rendering-lighting-only)
   * [Deferred Rendering (Reflections Only)](https://github.com/Voulz/ArchVisTools/wiki/Movie-Render-Queue-Passes#archvis-deferred-rendering-reflections-only)
   * [Deferred Rendering (Path Tracer)](https://github.com/Voulz/ArchVisTools/wiki/Movie-Render-Queue-Passes#archvis-deferred-rendering-path-tracer)
 
