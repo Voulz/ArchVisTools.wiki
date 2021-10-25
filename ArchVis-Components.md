@@ -1,3 +1,3 @@
-# SU_FaceCameraComponent
+# FaceCameraComponent
 
-Mimic the `Follow Camera` option for components in SketchUp
+Mimic the `Always face camera` option for components in SketchUp
