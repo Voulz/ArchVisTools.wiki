@@ -8,6 +8,14 @@ For the output to work properly, either delete or deactivate the default `Deferr
 
 ![Delete or deactivate the default Deferred Rendering Pass](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/ArchVis_MRQ_Deferred%20Rendering2_.jpg)
 
+The following Passes are available:
+- [ArchVis] Deferred Rendering
+- [ArchVis] Deferred Rendering (Unlit)
+- [ArchVis] Deferred Rendering (Detail Lighting)
+- [ArchVis] Deferred Rendering (Lighting Only)
+- [ArchVis] Deferred Rendering (Reflections Only)
+- [ArchVis] Path Tracer
+
 ## Common Settings
 
 All the `[ArchVis] Deferred Rendering Passes` have these common settings:
@@ -63,6 +71,12 @@ With an `ArchVisCineCamera` properly set up and an `[ArchVis] Deferred Rendering
 
 ![DetailLightingOnly](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/Originals/DownTown.DetailLightingOnly%5BArchVis%5D.png)
 
+## [ArchVis] Deferred Rendering (Lighting Only)
+
+Same as a regular `Deferred Rendering (Lighting Only) Pass` but handles the Perspective Correction of an `ArchVisCineCamera`.  
+With an `ArchVisCineCamera` properly set up and an `[ArchVis] Deferred Rendering (Lighting Only) Pass` (note how the vertical lines stay vertical):
+
+![LightingOnly](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/Originals/DownTown.LightingOnly%5BArchVis%5D.png)
 
 ## [ArchVis] Deferred Rendering (Reflections Only)
 
