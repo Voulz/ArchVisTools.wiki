@@ -1,7 +1,7 @@
 The Sample file is based on a new `First Person Shooter` Blueprint template, with added content from the free Epic Pack `Soul: City`, and the plugin `ArchVis Tools` installed.
 
 You can download a Packaged Version for Windows [here](https://drive.google.com/file/d/1ar9R2KT9wfLSLPvqd80uwX95oLIAYaNo/view?usp=sharing)  
-and the project file itself [here](https://drive.google.com/file/d/1ar9R2KT9wfLSLPvqd80uwX95oLIAYaNo/view?usp=sharing) (The sample file will need rebuilding).
+and the project file itself [here](https://drive.google.com/file/d/1cmoDkovhbEemCvvQhMI7FLXTYPZaw6Fa/view?usp=sharing) (The sample file will need rebuilding).
 
 
 
