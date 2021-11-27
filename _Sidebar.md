@@ -34,3 +34,5 @@
 * [FAQ / Known Issues](https://github.com/Voulz/ArchVisTools/wiki/FAQ)
 
 * [Sample File](https://github.com/Voulz/ArchVisTools/wiki/Sample-File)
+
+* [UE5 Hotfix](https://github.com/Voulz/ArchVisTools/wiki/UE5-Hotfix)
