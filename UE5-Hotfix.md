@@ -9,9 +9,9 @@ Keep in mind this is a beta version of only the ArchVisCamera (with the perspect
 
 ## Part 1 - Compile the plugin in UE5
 
-1. Install the plugin to `Unreal Engine 4.27`.
+1. From the Epic Games Launcher, install the ArchVisTools plugin to `Unreal Engine 4.27` (do not apply the hotfix yet).
 
-1. Once done, the source files should be accessible at: `C:\Program Files\Epic Games\UE_4.27\Engine\Plugins\Marketplace\ArchVisTools`  
+1. Once done, the source files of the plugin should be accessible at: `C:\Program Files\Epic Games\UE_4.27\Engine\Plugins\Marketplace\ArchVisTools`  
 ![](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/UE5%20Hotfix/1_2_UE4_EngineFolder.jpg)  
 _If you copy this folder directly in the UE5 Plugins folder, it will not work so you will need to compile it with UE5._  
 
