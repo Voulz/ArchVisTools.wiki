@@ -15,7 +15,8 @@
   * [Deferred Rendering (Detail Lighting)](https://github.com/Voulz/ArchVisTools/wiki/Movie-Render-Queue-Passes#archvis-deferred-rendering-detail-lighting)
   * [Deferred Rendering (Lighting Only)](https://github.com/Voulz/ArchVisTools/wiki/Movie-Render-Queue-Passes#archvis-deferred-rendering-lighting-only)
   * [Deferred Rendering (Reflections Only)](https://github.com/Voulz/ArchVisTools/wiki/Movie-Render-Queue-Passes#archvis-deferred-rendering-reflections-only)
-  * [Deferred Rendering (Path Tracer)](https://github.com/Voulz/ArchVisTools/wiki/Movie-Render-Queue-Passes#archvis-deferred-rendering-path-tracer)
+  * [Path Tracer](https://github.com/Voulz/ArchVisTools/wiki/Movie-Render-Queue-Passes#archvis-deferred-rendering-path-tracer)
+  * [Object Ids (Limited)](https://github.com/Voulz/ArchVisTools/wiki/Movie-Render-Queue-Passes#archvis-object-ids-limited)
 
 * [Dataprep Operations](https://github.com/Voulz/ArchVisTools/wiki/Dataprep-Operations)
 	* [Branch Merge](https://github.com/Voulz/ArchVisTools/wiki/Dataprep-Operations#branch-merge)
