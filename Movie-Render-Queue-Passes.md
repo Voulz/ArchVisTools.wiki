@@ -15,6 +15,7 @@ The following Passes are available:
 - [[ArchVis] Deferred Rendering (Lighting Only)](https://github.com/Voulz/ArchVisTools/wiki/Movie-Render-Queue-Passes#archvis-deferred-rendering-lighting-only)
 - [[ArchVis] Deferred Rendering (Reflections Only)](https://github.com/Voulz/ArchVisTools/wiki/Movie-Render-Queue-Passes#archvis-deferred-rendering-reflections-only)
 - [[ArchVis] Path Tracer](https://github.com/Voulz/ArchVisTools/wiki/Movie-Render-Queue-Passes#archvis-deferred-rendering-path-tracer)
+- [[ArchVis] Object Ids (Limited)](https://github.com/Voulz/ArchVisTools/wiki/Movie-Render-Queue-Passes#archvis-object-ids-limited)
 
 ## Common Settings
 
@@ -103,3 +104,9 @@ With an `ArchVisCineCamera` properly set up and an `[ArchVis] Deferred Rendering
 ![PathTracer](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/Originals/DownTown.PathTracer%5BArchVis%5D.png)
 
 ![PathTracer GIF](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/MarketingImages/DownTown0.PathTracer%5BArchVis%5DS.gif)
+
+## [ArchVis] Object Ids (Limited)
+
+Same as the additional `Object Ids (limited) Pass` but handles the Perspective Correction of an `ArchVisCineCamera`.  
+For a proper result, ensure that you are exporting to an EXR format (not PNG or JPG) and are following the standard instructions:
+https://docs.unrealengine.com/4.26/en-US/AnimatingObjects/Sequencer/Workflow/RenderAndExport/HighQualityMediaExport/RenderPasses/
