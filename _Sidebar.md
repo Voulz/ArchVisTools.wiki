@@ -35,4 +35,4 @@
 
 * [Sample File](https://github.com/Voulz/ArchVisTools/wiki/Sample-File)
 
-* [UE5 Hotfix](https://github.com/Voulz/ArchVisTools/wiki/UE5-Hotfix)
+* [UE5 Early Access 2](https://github.com/Voulz/ArchVisTools/wiki/UE5-Early-Access-2)
