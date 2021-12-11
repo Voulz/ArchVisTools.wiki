@@ -1,15 +1,12 @@
-> _ArchVis Tools is currently only compatible with UE4.27 and is **NOT** compatible with UE5._  
-> _I started working on a beta version of the ArchVisCamera (with the perspective correction) and the Movie Render Queue Passes that works with UE5 Early Access 2._  
-> _You can contact me at my support email  voulz.git@gmail.com  with a proof of purchase and I can share that with you._  
+> _ArchVis Tools v1.1 is currently only available with UE4.27 and is compatible with UE5 Early Access 2._  
 > **Official support for UE5 will only be added once UE5 official release is out.**
 
-# UE5 Early Access 2 Hotfix
-The instructions below are to install the hotfix for UE5 Early Access 2.  
-Keep in mind this is a beta version of only the ArchVisCamera (with the perspective correction) and the Movie Render Queue Passes.
+# UE5 Early Access 2
+The instructions below are to install ArchVis Tools v1.1 for UE5 Early Access 2.  
 
 ## Part 1 - Compile the plugin in UE5
 
-1. From the Epic Games Launcher, install the ArchVisTools plugin to `Unreal Engine 4.27` (do not apply the hotfix yet).
+1. From the Epic Games Launcher, install the ArchVisTools plugin to `Unreal Engine 4.27`.
 
 1. Once done, the source files of the plugin should be accessible at: `C:\Program Files\Epic Games\UE_4.27\Engine\Plugins\Marketplace\ArchVisTools`  
 ![](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/UE5%20Hotfix/1_2_UE4_EngineFolder.jpg)  
@@ -18,16 +15,11 @@ _If you copy this folder directly in the UE5 Plugins folder, it will not work so
 1. Open `UE5 Early Access 2` and create a new `C++ project`.  
 _For reference, I created a new project with the `C++ First Person Template` that I called `TempUE5` which is located on my PC at `C:\Unreal Projects\TempUE5`_
 
-1. Once it is compiled and ready, close the project and open the newly created `Project Folder` (in my case located at `C:\Unreal Projects\TempUE5`) which should look something like this:  
-![](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/UE5%20Hotfix/1_4_TempUE5_ProjectFolder.jpg)  
-Create a new folder called `Plugins`:  
+1. Once it is compiled and ready, close the project and open the newly created `Project Folder` (in my case located at `C:\Unreal Projects\TempUE5`) and create a new folder called `Plugins`:  
 ![](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/UE5%20Hotfix/1_4_TempUE5_ProjectFolder_Plugins.jpg)  
 and copy in there the ArchVisTools plugin folder from
 `C:\Program Files\Epic Games\UE_4.27\Engine\Plugins\Marketplace\ArchVisTools` :
 ![](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/UE5%20Hotfix/1_4_TempUE5_ProjectFolder_Plugins_ArchVisTools.jpg)  
-
-1. Now, copy here the temporary fix, replacing the 3 files: 
-![](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/UE5%20Hotfix/1_5_TempUE5_Hotfix.jpg)  
 
 1. You can now open the project with UE5.  
 **You will always get a popup saying that the plugin is designed for UE 4.27 which is fine, just load it anyway.**  
