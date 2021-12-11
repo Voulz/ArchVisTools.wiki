@@ -108,5 +108,5 @@ With an `ArchVisCineCamera` properly set up and an `[ArchVis] Deferred Rendering
 ## [ArchVis] Object Ids (Limited)
 
 Same as the additional `Object Ids (limited) Pass` but handles the Perspective Correction of an `ArchVisCineCamera`.  
-For a proper result, ensure that you are exporting to an EXR format (not PNG or JPG) and are following the standard instructions:
+For a proper result, ensure that you are exporting to an EXR format (not PNG or JPG) and are following the standard instructions:  
 https://docs.unrealengine.com/4.26/en-US/AnimatingObjects/Sequencer/Workflow/RenderAndExport/HighQualityMediaExport/RenderPasses/
