@@ -15,7 +15,7 @@ If you have any `Issue` or `Feature Request`, please do so in the [Issues](https
 ## v1.1 (2021 12-12)
 
 - added the **Movie Render Queue Pass [ArchVis] Object Id (Limited)**
-- Custom Dataprep Blueprints have been converted to C++ to make it easier to update in the future and to handle multiple engine versions.
+- Custom Dataprep Blueprints have been converted to C++ to make it easier to update in the future and to handle multiple engine versions.  The Blueprint versions have been deprecated and will be deleted in the future. Newly created nodes will automatically use the C++ version.
 
 ## v1.0 (2021 11-02)
 
