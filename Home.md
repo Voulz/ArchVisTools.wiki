@@ -10,6 +10,21 @@ Please check the page you would like to see on the sidebar for more details abou
 
 If you have any `Issue` or `Feature Request`, please do so in the [Issues](https://github.com/Voulz/ArchVisTools/issues)
 
+Please wait a few days after an update of the engine to ensure I have time to test the plugin and to make any necessary adjustments.
+
+# Quick start guide
+
+1. Once the plugin is installed, you can add an ArchVisCineCamera to your scene, either by clicking on your `Viewport Options` dropdown, then `Create Camera Here` > `ArchVisCineCameraActor`, or by searching `ArchVisCineCameraActor` in the `Place Actors` panel.  
+![Via Create Camera Here](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/ArchVis_Actor_CreateCameraHere_.jpg)  
+![Via Place Actors](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/ArchVis_Actor_PlaceActors_.jpg)
+
+1. Once the `ArchVisCineCameraActor` is selected, you can access the perspective correction options in the details panel. Ensure `Correct Perspective` is checked and you can adjust the amount of correction via `Correction Strength`.  
+![Perspective Correction Options](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/Originals/ArchVis_Actor_CorrectPerspective6.jpg)
+
+1. To export the view via `Movie Render Queue`, in the render settings make sure to add any of the `[Arch Vis]` render passes and to remove the default `Deferred Rendering` Pass.
+![ArchVis Deferred Rendering passes](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/ArchVis_MRQ_Deferred%20Rendering1_.jpg)  
+![ArchVis Deferred Rendering passes](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/ArchVis_MRQ_Deferred%20Rendering2_.jpg)  
+
 # Changelog
 
 ## v1.1 (2021 12-12)
