@@ -27,6 +27,11 @@ Please wait a few days after an update of the engine to ensure I have time to te
 
 # Changelog
 
+## v1.2 (2022 02-15):
+
+- Added support for High Res Rendering
+- The ArchVisCineCamera should now also be accessible through Place Actors > Cinematic
+
 ## v1.1 (2021 12-12)
 
 - added the **Movie Render Queue Pass [ArchVis] Object Id (Limited)**
