@@ -10,7 +10,7 @@ Please check the page you would like to see on the sidebar for more details abou
 
 If you have any `Issue` or `Feature Request`, please do so in the [Issues](https://github.com/Voulz/ArchVisTools/issues)
 
-Please wait a few days after an update of the engine to ensure I have time to test the plugin and to make any necessary adjustments.
+**Please wait a few days after an update of the engine to ensure I have time to test the plugin and to make any necessary adjustments.**
 
 # Quick start guide
 
