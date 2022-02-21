@@ -1,4 +1,4 @@
-> _ArchVis Tools v1.1 is currently only available with UE4.27 and is compatible with UE5 Early Access 2._  
+> _ArchVis Tools v1.2 is currently only available with UE4.27 and is compatible with UE5 Early Access 2._  
 > **Official support for UE5 will only be added once UE5 official release is out.**
 
 # UE5 Early Access 2
