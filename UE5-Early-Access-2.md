@@ -3,6 +3,8 @@
 
 # UE5 Early Access 2
 The instructions below are to install ArchVis Tools v1.2 for UE5 Early Access 2.  
+You can follow along with this video:  
+https://youtu.be/7WYlz61TCoU  
 
 ## Part 1 - Compile the plugin in UE5
 
