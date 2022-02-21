@@ -1,4 +1,6 @@
 * [Home](https://github.com/Voulz/ArchVisTools/wiki)
+  * [Quick Start Guide](https://github.com/Voulz/ArchVisTools/wiki#quick-start-guide)
+  * [Changelog](https://github.com/Voulz/ArchVisTools/wiki#changelog)
 
 * [ArchVis Cine Camera](https://github.com/Voulz/ArchVisTools/wiki/ArchVis-Cine-Camera)
   * [ArchVisCineCameraActor](https://github.com/Voulz/ArchVisTools/wiki/ArchVis-Cine-Camera#archviscinecameraactor)
