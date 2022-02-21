@@ -2,7 +2,7 @@
 > **Official support for UE5 will only be added once UE5 official release is out.**
 
 # UE5 Early Access 2
-The instructions below are to install ArchVis Tools v1.1 for UE5 Early Access 2.  
+The instructions below are to install ArchVis Tools v1.2 for UE5 Early Access 2.  
 
 ## Part 1 - Compile the plugin in UE5
 
