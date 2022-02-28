@@ -27,6 +27,11 @@ If you have any `Issue` or `Feature Request`, please do so in the [Issues](https
 
 # Changelog
 
+
+## v1.3 (2022 03-01):
+
+- Now compatible with Unreal Engine Preview 1
+
 ## v1.2 (2022 02-15):
 
 - Added support for High Res Rendering
