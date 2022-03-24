@@ -1,7 +1,7 @@
-> _ArchVis Tools v1.3 is currently only available with UE4.27 and is compatible with UE5 Early Access 2 and UE5 Preview 1._  
+> _ArchVis Tools v1.3 is currently only available with UE4.27 and is compatible with UE5 Early Access 2 and UE5 Preview 2._  
 > **Official support for UE5 will only be added once UE5 official release is out.**
 
-# UE5 Preview 1
+# UE5 Preview 1/2
 You can follow the instructions below, but make sure to save the plugin in the UE_5.0 engine folder in the end instead of the UE_5.0EA.
 
 # UE5 Early Access 2
