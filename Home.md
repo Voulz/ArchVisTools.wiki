@@ -27,10 +27,13 @@ If you have any `Issue` or `Feature Request`, please do so in the [Issues](https
 
 # Changelog
 
+## v1.4 (2022 04-19):
+
+- Now compatible with Unreal Engine 5.0 and Unreal Engine 5.0.1
 
 ## v1.3 (2022 03-01):
 
-- Now compatible with Unreal Engine Preview 1
+- Now compatible with Unreal Engine 5 Preview 1
 
 ## v1.2 (2022 02-15):
 
