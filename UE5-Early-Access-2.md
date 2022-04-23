@@ -1,27 +1,13 @@
-> _ArchVis Tools v1.3 is currently only available with UE4.27 and is compatible with UE5 Early Access 2 and UE5 Preview 2._  
-> **Official support for UE5 will only be added once UE5 official release is out.**
-
 # UE5
-As it is taking a lot more time than expected to have the plugin correctly processed by Epic (a lot of plugins getting updated right now), here are the instructions to make the plugin compile for UE5. Please keep it separate from the UE4 version as this change will stop the plugin from comiling for UE4.
-
-You can open this file (with Notepad for example) in the plugins folder:  
-`ArchVisTools/Source/ArchVisToolsEditor/Private/Dataprep/DataprepArchVisEditingOperation.cpp`
-
-and replace line 161 :  
-`BBox += Transform.TransformPosition(VertexBuffer->VertexPosition(Index));`  
-with:  
-`BBox += Transform.TransformPosition(FVector(VertexBuffer->VertexPosition(Index)));`
-
-I think that should be enough for it to compile with UE5, and the camera and movie render queue should also work; please follow the instructions below regarding compiling for UE5 Early Access 2 to do so.
-This might make the plugin not work in UE4, so only do that only in your UE5 project.
-
-Hope that helps while I am sorting the upload to the marketplace.
+**ArchVis Tools v1.4 is now compatible with UE5.0 and you can download it straight from the Marketplace/Epic Game Launcher.**
 
 
 # UE5 Preview 1/2
+**`The information below is obsolete as the plugin is now compatible with UE5. Please download the plugin straight from the Marketplace/Epic Game Launcher`**  
 You can follow the instructions below, but make sure to save the plugin in the UE_5.0 engine folder in the end instead of the UE_5.0EA.
 
 # UE5 Early Access 2
+**`The information below is obsolete as the plugin is now compatible with UE5. Please download the plugin straight from the Marketplace/Epic Game Launcher`**  
 The instructions below are to install ArchVis Tools v1.3 for UE5 Early Access 2.  
 You can follow along with this video:  
 https://youtu.be/7WYlz61TCoU  
