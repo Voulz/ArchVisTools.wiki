@@ -21,7 +21,11 @@ If you have any `Issue` or `Feature Request`, please do so in the [Issues](https
 1. Once the `ArchVisCineCameraActor` is selected, you can access the perspective correction options in the details panel. Ensure `Correct Perspective` is checked and you can adjust the amount of correction via `Correction Strength`.  
 ![Perspective Correction Options](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/Originals/ArchVis_Actor_CorrectPerspective6.jpg)
 
-1. To export the view via `Movie Render Queue`, in the render settings make sure to add any of the `[Arch Vis]` render passes and to remove the default `Deferred Rendering` Pass.
+1. We need to create a `Level Sequence` to export it in `Movie Render Queue`. Right click in the `Content Browser` and under `Animation`, create a new `Level Sequence`. In the `Sequencer` window, drag the `ArchVisCineCamera` from the `Outliner`.  
+![New Level Sequence](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/UnrealEditor_NewLevelSequence.jpg)
+![Drag from Outliner to Sequencer](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/UnrealEditor_Sequencer.jpg)
+
+1. To export the view via `Movie Render Queue`, add the newly created `Level Sequence` and, in the render settings, make sure to add any of the `[Arch Vis]` render passes and to remove the default `Deferred Rendering` Pass.  
 ![ArchVis Deferred Rendering passes](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/ArchVis_MRQ_Deferred%20Rendering1_.jpg)  
 ![ArchVis Deferred Rendering passes](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/ArchVis_MRQ_Deferred%20Rendering2_.jpg)  
 
