@@ -34,7 +34,9 @@
 		* [Delete Debug Data](https://github.com/Voulz/ArchVisTools/wiki/Dataprep-Operations#delete-debug-data)
 	* [Custom Operations](https://github.com/Voulz/ArchVisTools/wiki/Dataprep-Operations#custom-operations)
 
-* [FAQ / Known Issues](https://github.com/Voulz/ArchVisTools/wiki/FAQ)
+* [FAQ / Troubleshooting](https://github.com/Voulz/ArchVisTools/wiki/FAQ)
+  * [Known Issues](https://github.com/Voulz/ArchVisTools/wiki/FAQ#known-issues)
+  * [Troubleshooting](https://github.com/Voulz/ArchVisTools/wiki/FAQ#troubleshooting)
 
 * [Sample File](https://github.com/Voulz/ArchVisTools/wiki/Sample-File)
 
