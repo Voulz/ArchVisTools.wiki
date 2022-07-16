@@ -33,7 +33,7 @@ If you have any `Issue` or `Feature Request`, please do so in the [Issues](https
 
 ## v1.4 (2022 04-19):
 
-- Now compatible with Unreal Engine 5.0 (5.0.0, 5.0.1 and 5.02)
+- Now compatible with Unreal Engine 5.0 (5.0.0 - 5.0.3)
 
 ## v1.3 (2022 03-01):
 
