@@ -31,6 +31,11 @@ If you have any `Issue` or `Feature Request`, please do so in the [Issues](https
 
 # Changelog
 
+## v1.4.1 (2022 08-09):
+
+- Bug Fix on the Movie Render Queue Settings needing a manual reset when reloading a preset.
+- Small fixes on a few Dataprep recipies.
+
 ## v1.4 (2022 04-19):
 
 - Now compatible with Unreal Engine 5.0 (5.0.0 - 5.0.3)
