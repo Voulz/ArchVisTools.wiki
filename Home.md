@@ -31,6 +31,11 @@ If you have any `Issue` or `Feature Request`, please do so in the [Issues](https
 
 # Changelog
 
+## v1.4.2 (2022 10-23):
+
+- Compatible with UE 5.1 Preview 2 (not Preview 1).
+Still issues with the default Movie Render Queue Passes ObjectID not exporting on exr (has been reported to Epic) and Path Tracer not rendering with lower end graphic cards.
+
 ## v1.4.1 (2022 08-09):
 
 - Bug Fix on the Movie Render Queue Settings needing a manual reset when reloading a preset.
