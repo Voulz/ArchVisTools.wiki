@@ -1,34 +1,29 @@
 # UE5
 **ArchVis Tools v1.4 is now compatible with UE5.0 and you can download it straight from the Marketplace/Epic Game Launcher.**
 
-# UE5 Preview 2 
-You can follow the instructions below, but make sure to save the plugin in the UE_5.1 engine folder in the end instead of the UE_5.0EA.
-
-# UE5 Preview 1/2
-**`The information below is obsolete as the plugin is now compatible with UE5. Please download the plugin straight from the Marketplace/Epic Game Launcher`**  
-You can follow the instructions below, but make sure to save the plugin in the UE_5.0 engine folder in the end instead of the UE_5.0EA.
-
-# UE5 Early Access 2
-**`The information below is obsolete as the plugin is now compatible with UE5. Please download the plugin straight from the Marketplace/Epic Game Launcher`**  
-The instructions below are to install ArchVis Tools v1.3 for UE5 Early Access 2.  
-You can follow along with this video:  
+# UE 5.1 Preview 2 
+**There are some issues with 5.1 Preview 2, being that the ObjectID Pass does not export properly and the Path Tracer might not be available if you have a lower end graphic card. These two issues are present with the vanilla deferred passes and are not an issue with this plugin itself. They will hopefully be resolved in the final release of UE 5.1**  
+  
+To install the plugin for UE 5.1 Preview 2, you can follow the instructions below and/or follow along with this video which was made for a previous version of the plugin:  
 https://youtu.be/7WYlz61TCoU  
+  
+**Not compatible with UE 5.1 Preview 1**
 
-## Part 1 - Compile the plugin in UE5
+## Part 1 - Compile the plugin in UE5.1
 
-1. From the Epic Games Launcher, install the ArchVisTools plugin to `Unreal Engine 4.27`.
+1. From the Epic Games Launcher, install the ArchVisTools plugin to `Unreal Engine 5.0`.
 
-1. Once done, the source files of the plugin should be accessible at: `C:\Program Files\Epic Games\UE_4.27\Engine\Plugins\Marketplace\ArchVisTools`  
-![](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/UE5%20Hotfix/1_2_UE4_EngineFolder.jpg)  
-_If you copy this folder directly in the UE5 Plugins folder, it will not work so you will need to compile it with UE5._  
+1. Once done, the source files of the plugin should be accessible at: `C:\Program Files\Epic Games\UE_5.0\Engine\Plugins\Marketplace\ArchVisTools`  
+![](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/UE5%20Hotfix/1_2_UE5_EngineFolder.jpg)  
+_If you copy this folder directly in the UE5 Plugins folder, it will not work so you will need to compile it with UE5.1._  
 
-1. Open `UE5 Early Access 2` and create a new `C++ project`.  
+1. Open `UE5.1 Preview 2` and create a new `C++ project`.  
 _For reference, I created a new project with the `C++ First Person Template` that I called `TempUE5` which is located on my PC at `C:\Unreal Projects\TempUE5`_
 
 1. Once it is compiled and ready, close the project and open the newly created `Project Folder` (in my case located at `C:\Unreal Projects\TempUE5`) and create a new folder called `Plugins`:  
 ![](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/UE5%20Hotfix/1_4_TempUE5_ProjectFolder_Plugins.jpg)  
 and copy in there the ArchVisTools plugin folder from
-`C:\Program Files\Epic Games\UE_4.27\Engine\Plugins\Marketplace\ArchVisTools` :
+`C:\Program Files\Epic Games\UE_5.0\Engine\Plugins\Marketplace\ArchVisTools` :
 ![](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/UE5%20Hotfix/1_4_TempUE5_ProjectFolder_Plugins_ArchVisTools.jpg)  
 
 1. You can now open the project with UE5.  
@@ -44,11 +39,12 @@ It will then ask you to rebuild the modules and click Yes.
 
 ## Part 2 - Make the plugin available for all UE5 projects
 
+**This part is mot recommended. It would be preferred to just copy the newly compiled plugin folder to other projects and wait for the official version when 5.1 is out**  
 1. Well done, but the plugin is now only available in this project, so we need to copy it back to the Engine.  
 Close the project and go back to the project Plugins folder and cut the ArchVisTools folder:
 ![](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/UE5%20Hotfix/2_1_Cut.jpg)  
 
-1. Then navigate to the UE5 Engine folder `C:\Program Files\Epic Games\UE_5.0EA\Engine\Plugins\` and create a new folder called `Marketplace` (to follow what was done in the UE4.27 Plugins folder):  
+1. Then navigate to the UE5 Engine folder `C:\Program Files\Epic Games\UE_5.1\Engine\Plugins\` and create a new folder called `Marketplace` (to follow what was done in the UE5.0 Plugins folder):  
 ![](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/UE5%20Hotfix/2_2_Plugins_Marketplace.jpg)  
 and paste the ArchVisTools plugin from the project Plugins folder:  
 ![](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/UE5%20Hotfix/2_2_Plugins_Marketplace_ArchVisTools.jpg)  
