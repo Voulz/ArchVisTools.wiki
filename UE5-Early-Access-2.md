@@ -1,6 +1,8 @@
 # UE5
 **ArchVis Tools v1.4 is now compatible with UE5.0 and you can download it straight from the Marketplace/Epic Game Launcher.**
 
+# UE5 Preview 2 
+You can follow the instructions below, but make sure to save the plugin in the UE_5.1 engine folder in the end instead of the UE_5.0EA.
 
 # UE5 Preview 1/2
 **`The information below is obsolete as the plugin is now compatible with UE5. Please download the plugin straight from the Marketplace/Epic Game Launcher`**  
