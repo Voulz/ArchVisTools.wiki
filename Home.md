@@ -36,6 +36,7 @@ If you have any `Issue` or `Feature Request`, please do so in the [Issues](https
 - Compatible with UE 5.1.
 - **Path Tracer not rendering with lower end graphic cards due to changes in the Engine.** I am actually not able to test the Path Tracer pass anymore :(
 - Better support of NearClipPlane in the editor. Default CineCameras now have the property `Custom Near Clip Plane` that you should use instead but it currently cannot be animated. You can still use the property `Override Near Clip Plane` of the ArchVis Camera which is animatable.
+- [Fix] Fixed a bug where the render from the Movie Render Queue wasn't matching the viewport when the Filmback settings of the camera were different from the aspect ratio of the output.
 
 ## v1.4.2 (2022 10-23):
 
