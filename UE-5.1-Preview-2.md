@@ -1,14 +1,11 @@
 # UE5
 **ArchVis Tools v1.5 is now compatible with UE5.1 and you will be able to download it straight from the Marketplace/Epic Game Launcher when the update is processed by Epic.**
 
-# UE 5.1 Preview 2 
-**There are some issues with 5.1 Preview 2, being that the ObjectID Pass does not export properly and the Path Tracer might not be available if you have a lower end graphic card. These two issues are present with the vanilla deferred passes and are not an issue with this plugin itself. They will hopefully be resolved in the final release of UE 5.1**  
+# UE 5.2 Preview 1 
   
-I am not able to make the plugin available from the launcher as UE 5.1 is not officially released.  
-In the meantime, to install the plugin for UE 5.1 Preview 2, you can follow the instructions below and/or follow along with this video which was made for a previous version of the plugin:  
+I am not able to make the plugin available from the launcher as UE 5.2 is not officially released.  
+In the meantime, to install the plugin for UE 5.2 Preview 1, you can follow the instructions below and/or follow along with this video which were made for a previous version of the plugin:  
 https://youtu.be/7WYlz61TCoU  
-  
-**Not compatible with UE 5.1 Preview 1**
 
 ## Part 1 - Compile the plugin in UE5.1
 
