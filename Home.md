@@ -31,6 +31,10 @@ If you have any `Issue` or `Feature Request`, please do so in the [Issues](https
 
 # Changelog
 
+## v1.5.1 (2023 04-03):
+
+- Compatible with UE 5.2 Preview 1.
+
 ## v1.5 (2022 11-20):
 
 - Compatible with UE 5.1.
