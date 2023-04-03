@@ -7,6 +7,13 @@ I am not able to make the plugin available from the launcher as UE 5.2 is not of
 In the meantime, to install the plugin for UE 5.2 Preview 1, you can follow the instructions below and/or follow along with this video which were made for a previous version of the plugin:  
 https://youtu.be/7WYlz61TCoU  
 
+## Part 0 - Building a C++ Project in the Engine
+
+The steps below require you to build a C++ Project. To ensure that the instructions below will work for you, please ensure that you can.  
+Open the latest version of the Engine, create a new `C++ project` with the First Person Template.  
+If the projects builds and run, you can follow the steps in Part 1.  
+If not, you will need to follow these instructions: https://docs.unrealengine.com/5.1/en-US/setting-up-visual-studio-development-environment-for-cplusplus-projects-in-unreal-engine/
+
 ## Part 1 - Compile the plugin in UE5.1
 
 1. From the Epic Games Launcher, install the ArchVisTools plugin to `Unreal Engine 5.0`.
