@@ -40,4 +40,4 @@
 
 * [Sample File](https://github.com/Voulz/ArchVisTools/wiki/Sample-File)
 
-* [UE5.1 Preview 2](https://github.com/Voulz/ArchVisTools/wiki/UE-5.1-Preview-2)
+* [UE5.4 Preview](https://github.com/Voulz/ArchVisTools/wiki/Manual-Compiling)
