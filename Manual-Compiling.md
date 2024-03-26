@@ -1,5 +1,5 @@
 # UE5
-**ArchVis Tools v1.5.4 is now compatible with UE5.4 and you will be able to download it straight from the Marketplace/Epic Game Launcher when the update is processed by Epic.**
+**ArchVis Tools v1.5.5 is now compatible with UE5.4 and you will be able to download it straight from the Marketplace/Epic Game Launcher when the update is processed by Epic.**
 
 # UE 5.4 Preview 
   
