@@ -31,6 +31,10 @@ If you have any `Issue` or `Feature Request`, please do so in the [Issues](https
 
 # Changelog
 
+## v1.5.5 (2024 03-26):
+
+- Compatible with UE 5.4 Preview
+
 ## v1.5.4 (2023 09-23):
 
 - [Fix] Fixed a packaging issue on UE 5.3
