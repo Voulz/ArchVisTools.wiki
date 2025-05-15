@@ -1,10 +1,23 @@
 # UE5
-**ArchVis Tools v1.5.5 is now compatible with UE5.4 and you will be able to download it straight from the Marketplace/Epic Game Launcher when the update is processed by Epic.**
+**ArchVis Tools v1.6.4 is compatible with UE5.5 and you will be able to download it straight from the Marketplace/Epic Game Launcher when the update is processed by Epic.**
 
-# UE 5.4 Preview 
+# UE 5.6 Preview 
   
-I am not able to make the plugin available from the launcher as UE 5.4 is not officially released.  
-In the meantime, to install the plugin for UE 5.4 Preview, you can install the updated version of the plugin on UE 5.3 and follow the instructions below and/or follow along with this video which were made for a previous version of the plugin:  
+I am not able to make the plugin available from the launcher as UE 5.6 is not officially released.  
+In the meantime, to install the plugin for UE 5.6 Preview, you will need to manually adjust the lines below:
+```
+// --- in Source\ArchVisTools\Public\ArchVisSceneCaptureComponent2D.h ---
+// line 45 should now look like this
+virtual void UpdateSceneCaptureContents(FSceneInterface* Scene, class ISceneRenderBuilder& SceneRenderBuilder) override;
+
+// ---  in Source\ArchVisTools\Private\ArchVisSceneCaptureComponent2D.cpp --- 
+// line 49 should now look like this
+void UArchVisSceneCaptureComponent2D::UpdateSceneCaptureContents(FSceneInterface* Scene, ISceneRenderBuilder& SceneRenderBuilder)
+
+// and line 60:
+Super::UpdateSceneCaptureContents(Scene, SceneRenderBuilder);
+```
+Then, follow the instructions below and/or follow along with this video which were made for a previous version of the plugin:  
 https://youtu.be/7WYlz61TCoU  
 
 ## Part 0 - Building a C++ Project in the Engine
