@@ -31,6 +31,34 @@ If you have any `Issue` or `Feature Request`, please do so in the [Issues](https
 
 # Changelog
 
+## v1.6.5 (2025 06-17):
+
+- Support for UE 5.6
+
+## v1.6.4 (2025 02-03):
+
+- Fixes for UE 5.5:
+
+  - High Resolution Rendering is not compatible with ArchVis Cine Camera and a regular Deferred Pass, keep using the ArchVis Deferred Passes instead
+
+  - Fix for control of the ArchVis Camera from Blueprint
+
+## v1.6.3 (2024 11-19):
+
+- Support for UE 5.5
+
+## v1.6.2 (2024 09-10):
+
+- [Fix] Allow Multi Camera export on UE 5.4
+
+## v1.6.1 (2024 07-24):
+
+- [Fix] Fixed an issue with Simulate and with GameMode on UE 5.4
+
+## v1.6.0 (2024 04-27):
+
+- Compatible with UE 5.4
+
 ## v1.5.5 (2024 03-26):
 
 - Compatible with UE 5.4 Preview
