@@ -1,4 +1,4 @@
-*`ArchVisTools v1.5.1` is built for `Unreal Engine v4.27 and v5.0.0 - v5.2 Preview 1` and currently references `Dataprep Editor v0.9/v1.0` and `Movie Render Queue v1.3`.   
+*`ArchVisTools v1.6.6` is built for `Unreal Engine v4.27 and v5.0 - v5.7`. Note that only the latest version is on active maintenance.   
 If the Engine or any of these plugin has been updated and `ArchVisTools` is not working as intended, please create an issue and I'll work on that as soon as possible.*
 
 
