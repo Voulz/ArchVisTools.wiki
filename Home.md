@@ -31,6 +31,10 @@ If you have any `Issue` or `Feature Request`, please do so in the [Issues](https
 
 # Changelog
 
+## v1.6.6 (2025 11-15):
+
+- Support for UE 5.7
+
 ## v1.6.5 (2025 06-17):
 
 - Support for UE 5.6
