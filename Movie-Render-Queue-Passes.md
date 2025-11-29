@@ -1,6 +1,6 @@
 # [ArchVis] Deferred Rendering Passes
 
-As the default `Deferred Rendering Passes` do not work with the `ArchVisCineCamera`, some `[ArchVis] Deferred Rendering Passes` were created to give the same type of output while also handling the `Projection Offset` of the `ArchVisCineCamera`.
+The default `Deferred Rendering Passes` does work with the `ArchVisCineCamera` but is not compatible with the `High Resolution` rendering, so some `[ArchVis] Deferred Rendering Passes` were created to give the same type of output while also handling the specifics of the `ArchVisCineCamera`.
 
 ![[ArchVis] Deferred Rendering Passes](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/ArchVis_MRQ_Deferred%20Rendering1_.jpg)
 
@@ -19,37 +19,9 @@ The following Passes are available:
 
 ## Common Settings
 
-All the `[ArchVis] Deferred Rendering Passes` have these common settings:
+All the `[ArchVis] Deferred Rendering Passes` have the same settings as a regular `Deferred Rendering` pass:
 
 ![Common Settings](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/ArchVis_MRQ_Deferred%20Rendering3_.jpg)
-
-### Override Near Clip Plane
-
-This allows you to override the `Near Clip Plane` distance, which is really useful for some interior shots or some small camera angles.  
-This value takes precedence over the property from the `ArchVisCineCamera`.  
-You can try it in the editor, by changing the `Near Clip Plane` value either in `Project Settings > Engine - General Settings > Settings > Near Clip Plane` for your project defaults, or use the command `r.SetNearClipPlane`. Sadly, these will not be carried over in Movie Render Queue, reason why I added this setting.  
-Will use the default Engine value if set to -1.0.
-
-### [Advanced] Auto Axis Flipping
-
-Movie Render Queue handles the projection matrices a bit differently than in game or in the editor, so the `Projection Offset` values need to be flipped in some circumstances that I am not sure of. Setting this to `auto` will try to flip it correctly but, if it ends up opposite to where it is supposed to be, you can uncheck it and manually adjust which axis is flipped with the 2 options below.  
-If you end up needing to change this option, please contact me via the [Issues](https://github.com/Voulz/ArchVisTools/issues) page to make it work by default.
-
-
-### [Flip Y Projection Offset]
-
-You can change if the `Y Projection Offset` value is flipped or not. The default value represent the value believed to be right.  
-If you end up needing to change this option, please contact me via the [Issues](https://github.com/Voulz/ArchVisTools/issues) page to make it work by default.
-
-### [Flip X Projection Offset]
-
-You can change if the `X Projection Offset` value is flipped or not. The default value represent the value believed to be right.  
-If you end up needing to change this option, please contact me via the [Issues](https://github.com/Voulz/ArchVisTools/issues) page to make it work by default.
-
-### [Debug]
-
-Print some debug information in the console, should only be useful if the Projection Offset is not handled correctly.
-
 
 ## [ArchVis] Deferred Rendering
 
