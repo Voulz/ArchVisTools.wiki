@@ -4,7 +4,7 @@ With a regular `Cine Camera`, note how the vertical lines of the buildings conve
 
 ![with a CineCamera](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/Originals/ArchVis_Actor_CorrectPerspective1.jpg)
 
-With an `ArchVis Cine Camera` and the property `CorrectPerspective` set to `true`, note how the vertical lines of the buildings stay vertical:
+With an `ArchVis Cine Camera` and the `Correction Strength` turned on and set to a value of `1.0`, note how the vertical lines of the buildings stay vertical:
 
 ![with an ArchVis Cine Camera](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/Originals/ArchVis_Actor_CorrectPerspective6.jpg)
 
@@ -42,7 +42,7 @@ You can access and adjust the properties via Blueprint by referencing the `ArchV
 
 ## Properties
 
-### CorrectPerspective
+### CorrectPerspective (Hidden from UI)
 
 Set to `True` to activate a 2-Point Perspective mode which corrects the vertical lines to ensure they are actually vertical. The strength of the correction can be adjusted via `CorrectionStrength`.
 
@@ -70,37 +70,17 @@ CorrectionStrength of 1.0:
 
 ![CorrectionStrength of 0.0](https://github.com/Voulz/ArchVisTools/blob/main/Wiki/Screenshots/Originals/ArchVis_Actor_CorrectPerspective6_Focused.jpg)
 
-### ProjectionOffset
+### Manual Correction (Shift)
 
-The Projection Offset of the Camera. Allows viewing beyond the screen while keeping the same projection and vanishing points.
+The `Manual Correction (Shift)` of the Camera. Allows viewing beyond the screen while keeping the same projection and vanishing points.
 
-### FinalProjectionOffset
-
-The final Projection Offset computed internally.
-
-### AllowRoll
+### AllowRoll [Advanced Display]
 
 Set to `True` to allow the camera to roll.
-
-### OverrideNearClipPlane
-
-Allows the overriding of the `Near Clipping Plane` if the value is bigger than 0. To have the change affecting the Global Near Clipping Plane automatically, you need to set `bAutomaticNearClipPlaneHandling` to `true`.
-The `Near Clipping Plane` default settings is set in the `Project Settings > Engine - General Settings > Settings > Near Clip Plane` and can also be set with the command `r.SetNearClipPlane`.
-If `bAutomaticNearClipPlaneHandling` is set to `false`, it will only change the internal value of `OverrideNearClipPlane` but not actually set the Clipping Plane.
-
-### AutomaticNearClipPlaneHandling
-
-If set to true, the Global Near Clipping Plane will automatically be set to the value of `OverrideNearClipPlane`. If set to false, the component will not alter the Global Near Clipping Plane even if OverrideNearClipPlane is set.
 
 ### MaxPitch [Advanced Display]
 
 The Maximum Pitch of the Camera. The camera will not rotate beyond this angle. Need to be less than 90.
-
-### UseAdditiveOffset [Advanced Display]
-
-If true, will use `CameraComponent::AddAdditiveOffset` to handle the projection. 
-This is the solution that works best, especially if trying to pilot the camera in the editor, but needs to be turned off if AdditiveOffset is used (when using Camera Shakes for example).
-In case of issue or conflicting use of the AdditiveOffset, set to false and let me know.
 
 # ArchVisSceneCapture2D
 
