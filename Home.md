@@ -31,6 +31,11 @@ If you have any `Issue` or `Feature Request`, please do so in the [Issues](https
 
 # Changelog
 
+## v1.6.6.1 and v1.6.5.2 (2026 05-30):
+
+- Updated plugin for UE 5.6 and UE 5.7 to support deprojection from the ArchVis Camera
+- version from UE 5.7 should be compatible with UE 5.8 Preview, but requires manual compiling
+
 ## v1.6.6 (2025 11-15):
 
 - Support for UE 5.7
